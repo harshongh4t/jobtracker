@@ -401,9 +401,22 @@ def by_region(rows, order):
                    md_table([j for j in rows if j["region"] == r]) for r in order)
 
 
+def parse_args():
+    import argparse
+    ap = argparse.ArgumentParser(description="JobTracker: resume-based job scan")
+    ap.add_argument("--resume", help="resume file to use instead of the one in resume/ "
+                                     "(PDF needs the pdftotext tool; DOCX, TXT and MD work everywhere)")
+    ap.add_argument("--profile-only", action="store_true",
+                    help="only print the profile built from the resume; do not scan job boards")
+    return ap.parse_args()
+
+
 def main():
+    args = parse_args()
     settings = load("settings.json", {})
-    path = find_resume()
+    path = os.path.abspath(args.resume) if args.resume else find_resume()
+    if path and not os.path.exists(path):
+        sys.exit(f"Resume file not found: {path}")
     if not path:
         msg = ("No resume found. Upload your resume (PDF, DOCX, TXT or MD) into the `resume/` folder "
                "of YOUR PRIVATE copy of this repository, then run the workflow again.")
@@ -412,7 +425,11 @@ def main():
         set_output("new_count", 0)
         return
 
-    text = resume_text(path)
+    try:
+        text = resume_text(path)
+    except FileNotFoundError:
+        sys.exit("Reading a PDF needs the 'pdftotext' tool (poppler), which isn't installed here. "
+                 "Use a DOCX/TXT/MD copy for local runs; GitHub Actions installs pdftotext automatically.")
     if len(text.strip()) < 200:
         msg = (f"Could not read enough text from `{os.path.basename(path)}`. If it is a scanned/image PDF, "
                "upload a DOCX or a text-based PDF instead.")
@@ -423,6 +440,16 @@ def main():
 
     profile = build_profile(text, load("tracker/skills.json"), load("tracker/regions.json"), settings)
     del text  # the resume text is not used or stored beyond this point
+
+    if args.profile_only:
+        top = sorted(profile["keywords"].items(), key=lambda kv: -kv[1])
+        print(f"Role families : {', '.join(profile['families'])}")
+        print(f"Family scores : {', '.join(f'{k} {v}' for k, v in profile['family_scores'].items() if v)}")
+        print(f"Experience    : {profile['years']} years ({profile['years_source']})")
+        print(f"Regions       : {', '.join(profile['wanted_regions'])}")
+        print(f"Title filters : {', '.join(profile['title_include'])}")
+        print(f"Skills ({len(top)}): {', '.join(f'{k}:{w}' for k, w in top)}")
+        return
 
     inc = compile_patterns(profile["title_include"])
     exc = compile_patterns(profile["title_exclude"])
