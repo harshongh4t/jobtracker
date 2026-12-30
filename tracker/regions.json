@@ -1,0 +1,25 @@
+{
+ "India": ["india", "bengaluru", "bangalore", "pune", "hyderabad", "chennai", "gurugram", "gurgaon", "noida", "delhi", "mumbai", "kolkata", "ahmedabad", "kochi", "karnataka"],
+ "Europe": [
+  "germany", "deutschland", "berlin", "munich", "münchen", "hamburg", "frankfurt", "cologne", "stuttgart",
+  "ireland", "dublin", "cork", "netherlands", "amsterdam", "rotterdam", "utrecht", "eindhoven",
+  "poland", "warsaw", "kraków", "krakow", "wrocław", "wroclaw", "gdańsk", "gdansk",
+  "switzerland", "zurich", "zürich", "geneva", "lausanne", "basel", "france", "paris", "lyon",
+  "spain", "madrid", "barcelona", "portugal", "lisbon", "porto", "austria", "vienna", "belgium", "brussels",
+  "sweden", "stockholm", "denmark", "copenhagen", "finland", "helsinki", "norway", "oslo",
+  "czech", "prague", "brno", "romania", "bucharest", "italy", "milan", "estonia", "tallinn",
+  "emea", "europe"
+ ],
+ "UK": ["united kingdom", "london", "manchester", "edinburgh", "cambridge", "bristol", "belfast", "uk"],
+ "USA": [
+  "united states", "usa", "u.s.", "us-remote", "remote - us", "remote, us",
+  "california", "texas", "washington", "new york", "massachusetts", "colorado", "north carolina", "virginia",
+  "sunnyvale", "santa clara", "san jose", "san francisco", "mountain view", "palo alto",
+  "austin", "seattle", "redmond", "boston", "denver", "raleigh", "atlanta", "chicago",
+  ", ca", ", tx", ", wa", ", ny", ", ma", ", co", ", nc", ", va", ", ga", ", il"
+ ],
+ "Canada": ["canada", "toronto", "vancouver", "montreal", "ottawa", "calgary", "waterloo"],
+ "Middle East": ["united arab emirates", "uae", "dubai", "abu dhabi", "saudi", "riyadh", "qatar", "doha", "israel", "tel aviv"],
+ "APAC": ["singapore", "australia", "sydney", "melbourne", "japan", "tokyo", "malaysia", "kuala lumpur", "new zealand", "philippines", "taiwan", "taipei", "apac"],
+ "Remote": ["remote", "anywhere", "work from home", "worldwide"]
+}

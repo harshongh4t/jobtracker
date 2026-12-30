@@ -1,0 +1,16 @@
+{
+ "_help": "Only wanted_regions is required. Everything else is optional; leave it empty to let JobTracker work it out from your resume. Region names: India, Europe, UK, USA, Canada, Middle East, APAC, Remote. Role families: sdet, backend, frontend, devops, data, ml, security, mobile.",
+
+ "wanted_regions": ["India", "Remote"],
+
+ "role_families": [],
+ "years_experience": null,
+
+ "extra_titles": [],
+ "extra_keywords": {},
+ "ignore_keywords": [],
+ "extra_title_exclude": [],
+
+ "min_score": 5,
+ "region_min_score": {}
+}

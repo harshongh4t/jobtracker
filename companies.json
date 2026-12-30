@@ -1,0 +1,45 @@
+{
+ "_help": "Job boards to scan. Add a company by its slug (see README, 'Adding a company'). A wrong slug only shows up under 'Source errors' in the report.",
+ "greenhouse": [
+  {"name": "SentinelOne", "slug": "sentinellabs"},
+  {"name": "Netskope", "slug": "netskope"},
+  {"name": "Zscaler", "slug": "zscaler"},
+  {"name": "Okta", "slug": "okta"},
+  {"name": "Cloudflare", "slug": "cloudflare"},
+  {"name": "Wiz", "slug": "wizinc"},
+  {"name": "Datadog", "slug": "datadog"},
+  {"name": "Elastic", "slug": "elastic"},
+  {"name": "Grafana Labs", "slug": "grafanalabs"},
+  {"name": "GitLab", "slug": "gitlab"},
+  {"name": "Canonical (Ubuntu)", "slug": "canonical"},
+  {"name": "MongoDB", "slug": "mongodb"},
+  {"name": "Pure Storage", "slug": "purestorage"},
+  {"name": "Rubrik", "slug": "rubrik"},
+  {"name": "Stripe", "slug": "stripe"},
+  {"name": "Adyen", "slug": "adyen"},
+  {"name": "Intercom", "slug": "intercom"},
+  {"name": "N26", "slug": "n26"},
+  {"name": "Celonis", "slug": "celonis"},
+  {"name": "DeepIntent", "slug": "deepintent"},
+  {"name": "Databricks", "slug": "databricks"},
+  {"name": "Coinbase", "slug": "coinbase"},
+  {"name": "Airbnb", "slug": "airbnb"},
+  {"name": "Dropbox", "slug": "dropbox"},
+  {"name": "Twilio", "slug": "twilio"},
+  {"name": "Reddit", "slug": "reddit"},
+  {"name": "Pinterest", "slug": "pinterest"},
+  {"name": "Figma", "slug": "figma"},
+  {"name": "Discord", "slug": "discord"},
+  {"name": "Samsara", "slug": "samsara"}
+ ],
+ "lever": [
+  {"name": "Sysdig", "slug": "sysdig"}
+ ],
+ "ashby": [],
+ "smartrecruiters": [],
+ "workday": [
+  {"name": "CrowdStrike", "host": "crowdstrike.wd5.myworkdayjobs.com", "tenant": "crowdstrike", "site": "crowdstrikecareers"},
+  {"name": "Red Hat", "host": "redhat.wd5.myworkdayjobs.com", "tenant": "redhat", "site": "Jobs"}
+ ],
+ "aggregators": ["arbeitnow", "remotive"]
+}

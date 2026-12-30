@@ -1,0 +1,62 @@
+{
+ "families": {
+  "sdet": {
+   "signals": ["sdet", "test automation", "qa", "quality assurance", "quality engineer", "test engineer", "selenium", "playwright", "cypress", "appium", "pytest", "testng", "test cases", "test plan", "regression", "test strategy", "bdd", "gherkin", "jira xray"],
+   "titles": ["sdet", "software engineer in test", "development engineer in test", "engineer in test", "test engineer", "testing engineer", "quality engineer", "quality engineering", "qa engineer", "qa automation", "quality assurance", "test automation", "automation engineer", "validation engineer", "software quality"],
+   "searches": ["SDET", "Software Engineer in Test", "Quality Engineer", "QA Engineer"]
+  },
+  "backend": {
+   "signals": ["backend", "back-end", "microservices", "rest api", "spring boot", "django", "flask", "fastapi", "node.js", "golang", "distributed systems", "kafka", "grpc", "api design", "java", "scalability"],
+   "titles": ["software engineer", "software developer", "backend", "back-end", "back end", "sde", "member of technical staff", "api engineer", "java developer", "python developer", "golang developer"],
+   "searches": ["Software Engineer", "Backend Engineer", "Software Developer"]
+  },
+  "frontend": {
+   "signals": ["frontend", "front-end", "react", "angular", "vue", "next.js", "css", "html", "redux", "typescript", "ui development", "web performance"],
+   "titles": ["frontend", "front-end", "front end", "ui engineer", "web developer", "react developer", "angular developer", "full stack", "full-stack", "fullstack"],
+   "searches": ["Frontend Engineer", "Full Stack Engineer", "React Developer"]
+  },
+  "devops": {
+   "signals": ["devops", "sre", "site reliability", "terraform", "kubernetes", "ansible", "helm", "prometheus", "grafana", "ci/cd", "argocd", "cloudformation", "infrastructure as code", "openshift"],
+   "titles": ["devops", "site reliability", "sre", "platform engineer", "infrastructure engineer", "cloud engineer", "production engineer", "build engineer", "release engineer", "devsecops"],
+   "searches": ["DevOps Engineer", "Site Reliability Engineer", "Platform Engineer"]
+  },
+  "data": {
+   "signals": ["data engineer", "spark", "airflow", "etl", "data pipeline", "snowflake", "dbt", "bigquery", "redshift", "databricks", "hadoop", "data warehouse", "kafka"],
+   "titles": ["data engineer", "analytics engineer", "data platform", "big data", "etl developer", "data architect"],
+   "searches": ["Data Engineer", "Analytics Engineer"]
+  },
+  "ml": {
+   "signals": ["machine learning", "deep learning", "pytorch", "tensorflow", "nlp", "llm", "computer vision", "scikit-learn", "mlops", "data science", "generative ai", "rag"],
+   "titles": ["machine learning", "ml engineer", "ai engineer", "data scientist", "applied scientist", "research scientist", "mlops", "nlp engineer"],
+   "searches": ["Machine Learning Engineer", "Data Scientist", "AI Engineer"]
+  },
+  "security": {
+   "signals": ["penetration testing", "soc", "siem", "threat hunting", "vulnerability", "incident response", "edr", "malware", "detection engineering", "appsec", "owasp", "cissp", "oscp", "splunk", "forensics"],
+   "titles": ["security engineer", "security analyst", "detection engineer", "threat", "soc analyst", "application security", "product security", "penetration tester", "security researcher", "incident response"],
+   "searches": ["Security Engineer", "Detection Engineer", "Security Analyst"]
+  },
+  "mobile": {
+   "signals": ["android", "ios", "kotlin", "swift", "flutter", "react native", "jetpack compose", "swiftui", "mobile app"],
+   "titles": ["android", "ios", "mobile engineer", "mobile developer", "flutter developer", "react native"],
+   "searches": ["Android Engineer", "iOS Engineer", "Mobile Engineer"]
+  }
+ },
+
+ "title_exclude": [
+  "intern", "internship", "graduate", "new grad", "apprentice", "working student", "trainee",
+  "director", "vp", "vice president", "head of", "manager", "federal", "clearance", "classified",
+  "sales", "account executive", "marketing", "recruit", "salesforce", "zuora",
+  "manufacturing", "mechanical", "electrical", "civil", "supplier quality"
+ ],
+
+ "skills": {
+  "python": 2, "java": 2, "javascript": 1, "typescript": 2, "golang": 2, "go lang": 2, "rust": 2, "c++": 2, "c#": 2, "kotlin": 2, "swift": 2, "scala": 2, "ruby": 1, "php": 1, "bash": 1, "powershell": 1, "sql": 1,
+  "selenium": 2, "playwright": 3, "cypress": 2, "appium": 2, "pytest": 2, "testng": 2, "junit": 1, "robot framework": 2, "postman": 1, "rest assured": 2, "jmeter": 2, "k6": 2, "gatling": 2, "bdd": 1, "gherkin": 1, "cucumber": 1, "api testing": 2, "performance testing": 2, "load testing": 2, "test strategy": 2, "white-box": 2, "jira xray": 1,
+  "react": 2, "angular": 2, "vue": 2, "next.js": 2, "node.js": 2, "spring boot": 2, "django": 2, "flask": 1, "fastapi": 2, ".net": 2, "graphql": 2, "grpc": 2, "microservices": 2, "distributed systems": 3, "kafka": 2, "rabbitmq": 1, "redis": 1, "postgres": 1, "postgresql": 1, "mysql": 1, "mongodb": 1, "cassandra": 1, "elasticsearch": 1,
+  "aws": 2, "azure": 2, "gcp": 2, "kubernetes": 3, "openshift": 3, "docker": 1, "helm": 2, "terraform": 3, "ansible": 2, "jenkins": 1, "github actions": 1, "gitlab ci": 1, "ci/cd": 1, "argocd": 2, "prometheus": 2, "grafana": 1, "linux": 2, "kernel": 3, "ebpf": 3,
+  "spark": 2, "airflow": 2, "snowflake": 2, "dbt": 2, "databricks": 2, "bigquery": 2, "etl": 1, "pytorch": 2, "tensorflow": 2, "scikit-learn": 2, "nlp": 2, "llm": 2, "computer vision": 2, "mlops": 2, "generative ai": 2, "rag": 1,
+  "security": 1, "edr": 3, "endpoint": 2, "siem": 2, "splunk": 2, "threat": 2, "malware": 2, "forensics": 2, "vulnerability": 1, "owasp": 2, "penetration testing": 2, "incident response": 2, "detection": 1,
+  "android": 2, "ios": 2, "flutter": 2, "react native": 2, "swiftui": 2, "jetpack compose": 2,
+  "windows": 1, "macos": 1, "networking": 1, "tcp/ip": 1, "agile": 1, "scrum": 1
+ }
+}
